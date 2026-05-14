@@ -1,6 +1,5 @@
 /*
 Problem: Employees Earning More Than Their Managers
-
 Table: Employee
 
 +-------------+---------+
